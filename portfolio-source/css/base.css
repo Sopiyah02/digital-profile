@@ -1,0 +1,17 @@
+/* BASE: page background, headings, buttons */
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);font:17px/1.7 var(--font);background-color:var(--bg);background-image:radial-gradient(var(--dots) 1.6px,transparent 1.7px);background-size:24px 24px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--font-head);font-weight:600;margin:0}
+h3{font-size:19px;line-height:1.3}
+main{max-width:940px;margin:auto;padding:0 20px}
+section{padding:46px 0 6px}
+h2{display:inline-block;background:var(--rose);color:#fff;border:3px solid var(--ink);border-radius:14px;padding:4px 18px;box-shadow:var(--shadow);transform:rotate(-1.5deg);margin-bottom:24px;font-size:24px}
+h2 .num{background:var(--butter);color:var(--ink);border-radius:8px;padding:0 8px;margin-right:8px;font-size:18px}
+.btn{display:inline-block;padding:9px 22px;border:3px solid var(--ink);border-radius:14px;background:var(--butter);box-shadow:var(--shadow);font-family:var(--font-head);font-weight:600;margin:0 8px 10px 0;transition:.15s}
+.btn.alt{background:var(--cream)}
+.btn:hover,.contact a:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.paper{background:var(--cream);border:3px solid var(--ink);border-radius:18px;box-shadow:var(--shadow);padding:22px 24px}
+.paper p:first-child{margin-top:0}.paper p:last-child{margin-bottom:0}

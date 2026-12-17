@@ -1,0 +1,7 @@
+/* NAVIGATION BAR (top) */
+nav{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:3px solid var(--ink)}
+.nav{max-width:940px;margin:auto;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.logo{display:flex;align-items:center;gap:8px;font-family:var(--font-head);font-weight:600;font-size:20px}
+.links{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;font-weight:700;font-size:15px}
+.links a{padding:3px 12px;border-radius:99px;border:2px solid transparent}
+.links a:hover,.links a.active{background:var(--butter);border-color:var(--ink)}

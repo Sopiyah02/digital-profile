@@ -1,0 +1,14 @@
+/* COLORS AND FONTS: change the look of the whole site here */
+:root{
+  --bg:#f5b5c8;      /* page background */
+  --dots:#ea9bb4;    /* dotted pattern on the background */
+  --cream:#fff4ea;   /* cards and paper */
+  --ink:#3d2030;     /* text and outlines */
+  --rose:#d6537f;    /* main accent */
+  --blush:#fbd3df;   /* soft pink tags */
+  --butter:#ffe08a;  /* yellow highlight */
+  --mint:#c4ead6;    /* small green touch */
+  --shadow:4px 4px 0 var(--ink);  /* sticker shadow */
+  --font-head:"Fredoka","Segoe UI Rounded","Segoe UI",sans-serif;
+  --font:"Nunito","Segoe UI",system-ui,sans-serif;
+}
